@@ -11,7 +11,7 @@ Hello there,
 My name is **Alif Wahid**. Welcome to my website! It contains bits and
 pieces that interest me. All opinions expressed on this site are my own.
 
-I'm a solopreneur in New Zealand. After working as a computer engineer for more than two decades
+I'm a solopreneur in New Zealand. After working as a computer engineer for more than two decades,
 I've branched out into a solo career as of October 2025. Feel free to get in touch with me via
 [Bluesky][bluesky], [Substack][substack], or [Github][github]. I *don't* use any other platform.
 
