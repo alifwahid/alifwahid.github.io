@@ -1,21 +1,7 @@
-# Security Policy
 
-## Supported Versions
+This Git repo uses Jekyll to create a static website that
+is then securely served by GitHub Pages for alifwahid.com
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
-
-## Reporting a Vulnerability
-
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+I'm not accepting any pull requests to this repo, since it
+this repo is for my own website. And I'm also not aware of
+any critical security issues for Jekyll's dependencies.
